@@ -1,0 +1,142 @@
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+/* Encabezado */
+header {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+header h1 {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+header p {
+    color: #cbd5e1;
+}
+/* Menu de busqueda */
+nav {
+    margin-top: 20px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+nav a:hover {
+    background-color: #2563eb;
+}
+/* Portada */
+.portada {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+.portada h2 {
+    font-size: 32px;
+}
+.portada p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+}
+/* Secciones */
+.contenido {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 1000px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+h2 {
+    color: #2563eb;
+}
+h3 {
+    color: #334155;
+}
+p, li {
+    line-height: 1.6;
+}
+/* Buscador */
+#buscador {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+#buscador:focus {
+    outline: 2px solid #2563eb;
+}
+#mensaje {
+    color: #64748b;
+}
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th {
+    background-color: #1e293b;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+tr:hover {
+    background-color: #dbeafe;
+}
+/* Filas ocultas por el buscador */
+.oculto {
+    display: none;
+}
+
+/* Pie de pagina */
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Adaptacion para celulares */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+    .contenido {
+        margin: 15px;
+        padding: 15px;
+    }
+    nav a {
+        margin: 3px;
+        font-size: 14px;
+    }
+    table {
+        font-size: 14px;
+    }
+    th, td {
+        padding: 8px;
+    }
+}
